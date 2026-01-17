@@ -1,0 +1,121 @@
+# ExcellentCrates - 示例宝箱配置 / Example Crate Configuration
+# 复制此文件并重命名来创建新宝箱 / Copy and rename this file to create new crates
+
+Settings:
+  Name: '&6&l示例宝箱 Example Crate'
+  Permission:
+    Required: false
+    Node: ''
+  One_Timed: false
+
+Item:
+  Material: CHEST
+  Name: '&6&l示例宝箱 &7(右键打开)'
+  Lore:
+    - ''
+    - '&7右键点击打开宝箱'
+    - '&7Right-click to open'
+  Custom_Model_Data: 0
+
+Keys:
+  Items:
+    example_key:
+      Material: TRIPWIRE_HOOK
+      Name: '&e&l示例钥匙 Example Key'
+      Lore:
+        - ''
+        - '&7用于打开示例宝箱'
+        - '&7Use to open Example Crate'
+      Custom_Model_Data: 0
+
+# 动画配置 / Animation Configuration
+# 可用动画类型 / Available Animation Types:
+# - csgo        : CSGO风格转盘动画 (CSGO-style spinner)
+# - enclosing   : 包围式动画 (Enclosing animation)
+# - mystery     : 神秘箱动画 (Mystery box animation)
+# - roulette    : 轮盘动画 (Roulette animation)
+# - storm       : 风暴动画 (Storm animation)
+# - simple_roll : 简单滚动 (Simple roll, 在 simple_roll 文件夹)
+# - selective_1 : 选择式单选 (Selectable single, 在 selectable 文件夹)
+# - selective_3 : 选择式三选 (Selectable triple, 在 selectable 文件夹)
+Animation:
+  Enabled: true
+  Id: csgo
+
+Preview:
+  Enabled: true
+  Config: default
+
+Costs:
+  Keys:
+    Required_Keys:
+      - 'example_key'
+    Amount: 1
+
+Rewards:
+  List:
+    diamond_reward:
+      Rarity: rare
+      Weight: 25.0
+      Max_Wins: -1
+      Broadcast: false
+      Display:
+        Name: '&b&l钻石 Diamond'
+        Material: DIAMOND
+        Lore:
+          - '&7获得 5 颗钻石'
+          - '&7Get 5 diamonds'
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:5,id:"minecraft:diamond"}'
+            DataVersion: 3955
+      
+    gold_reward:
+      Rarity: common
+      Weight: 40.0
+      Max_Wins: -1
+      Broadcast: false
+      Display:
+        Name: '&6&l金锭 Gold Ingot'
+        Material: GOLD_INGOT
+        Lore:
+          - '&7获得 10 块金锭'
+          - '&7Get 10 gold ingots'
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:10,id:"minecraft:gold_ingot"}'
+            DataVersion: 3955
+      
+    iron_reward:
+      Rarity: common
+      Weight: 35.0
+      Max_Wins: -1
+      Broadcast: false
+      Display:
+        Name: '&7&l铁锭 Iron Ingot'
+        Material: IRON_INGOT
+        Lore:
+          - '&7获得 15 块铁锭'
+          - '&7Get 15 iron ingots'
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:15,id:"minecraft:iron_ingot"}'
+            DataVersion: 3955
+
+Hologram:
+  Enabled: false
+  Template: default
+  Y_Offset: 1.5
+
+Block_Locations: []
+
+Effect:
+  Model: SIMPLE
+  Particle:
+    Name: CLOUD

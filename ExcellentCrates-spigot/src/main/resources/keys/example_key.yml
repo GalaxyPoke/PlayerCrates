@@ -1,0 +1,9 @@
+# ExcellentCrates - 示例钥匙配置 / Example Key Configuration
+Name: '&e&l示例钥匙 Example Key'
+Virtual: false
+ItemStackable: true
+ItemData:
+  Provider: vanilla
+  Data:
+    Value: '{components:{"minecraft:custom_model_data":0,"minecraft:custom_name":''{"extra":[{"bold":true,"color":"yellow","text":"示例钥匙 Example Key"}],"text":""}'',"minecraft:lore":[''{"extra":[{"color":"gray","text":"用于打开示例宝箱"}],"text":""}'']}},count:1,id:"minecraft:tripwire_hook"}'
+    DataVersion: 3955

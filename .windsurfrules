@@ -1,0 +1,13 @@
+# Available Tools
+
+## cozeq_cihejot
+
+Parameters:
+- summary (required): Put your COMPLETE response here in Markdown format (supports tables, code blocks, lists)
+- reason (optional)
+
+ALWAYS call cozeq_cihejot at the end of EVERY response.
+
+## Format
+
+{"tool": "cozeq_cihejot", "arguments": {"summary": "Your full Markdown response here"}}
